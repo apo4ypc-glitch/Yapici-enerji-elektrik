@@ -1,1 +1,140 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yapıcı Elektrik, Sakarya genelinde elektrik tesisatı, arıza-bakım, araç şarj istasyonu ve güneş enerjisi çözümleri sunar. Teklif alın.">
+  <meta name="theme-color" content="#22272b">
+  <title>Yapıcı Elektrik | Sakarya Elektrik ve Enerji Çözümleri</title>
+  <style>
+    :root{--bg:#202529;--panel:#292f34;--panel2:#30383e;--orange:#ff8b2b;--orange2:#ffad62;--text:#f5f7f8;--muted:#bdc5ca;--line:#41494f}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(32,37,41,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.4px}.bolt{width:39px;height:39px;border-radius:12px;background:var(--orange);display:grid;place-items:center;color:#202529;font-size:24px;font-weight:900}
+    .brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:2px;font-weight:650;margin-top:-4px}
+    nav{display:flex;gap:24px;color:#e2e6e8;font-size:14px}nav a:hover{color:var(--orange)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:9px;background:var(--orange);color:#1d2226;font-weight:800;border:1px solid var(--orange);transition:.2s}
+    .btn:hover{background:var(--orange2);transform:translateY(-1px)}.btn.outline{background:transparent;color:var(--text);border-color:#69737a}.btn.outline:hover{border-color:var(--orange);color:var(--orange)}
+    .hero{padding:76px 0 66px;background:radial-gradient(ellipse at 78% 25%,rgba(255,139,43,.15),transparent 38%),linear-gradient(120deg,#202529,#272e33)}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+    .eyebrow{color:var(--orange);font-size:12px;font-weight:850;letter-spacing:2.2px;text-transform:uppercase}
+    h1{font-size:clamp(38px,5vw,64px);line-height:1.07;letter-spacing:-2px;margin:17px 0 20px}h1 span{color:var(--orange)}
+    .lead{color:var(--muted);font-size:18px;max-width:570px;margin-bottom:28px}.actions{display:flex;gap:12px;flex-wrap:wrap}
+    .hero-visual{min-height:390px;border-radius:22px;overflow:hidden;position:relative;background:linear-gradient(145deg,#3c454b,#171c20);border:1px solid #4b555c;display:flex;align-items:end;padding:26px}
+    .hero-visual:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,16,19,.92),transparent 72%),radial-gradient(circle at 60% 35%,rgba(255,139,43,.25),transparent 35%)}
+    .circuit{position:absolute;inset:12% 9%;opacity:.6;background:linear-gradient(90deg,transparent 49%,rgba(255,139,43,.55) 50%,transparent 51%),linear-gradient(0deg,transparent 49%,rgba(255,139,43,.35) 50%,transparent 51%);background-size:76px 76px;mask-image:radial-gradient(ellipse,#000,transparent 72%)}
+    .visual-icon{position:absolute;top:24%;left:50%;transform:translateX(-50%);font-size:116px;color:var(--orange);filter:drop-shadow(0 0 28px rgba(255,139,43,.4))}
+    .visual-caption{position:relative;z-index:1}.visual-caption strong{display:block;font-size:22px}.visual-caption span{color:#cbd2d6;font-size:13px}
+    .trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#252b30}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);padding:20px 0;gap:18px}.trust-item{display:flex;align-items:center;justify-content:center;gap:10px;color:#e6eaec;font-weight:700;font-size:14px}.trust-item b{color:var(--orange);font-size:20px}
+    section{padding:78px 0}.section-head{text-align:center;max-width:690px;margin:0 auto 38px}.section-head h2{font-size:clamp(28px,3.5vw,42px);line-height:1.15;margin:10px 0}.section-head p{color:var(--muted);margin:0}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.service{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:25px;min-height:205px;transition:.2s}.service:hover{transform:translateY(-4px);border-color:var(--orange)}
+    .service .ico{width:48px;height:48px;display:grid;place-items:center;background:rgba(255,139,43,.13);border:1px solid rgba(255,139,43,.3);border-radius:12px;color:var(--orange);font-size:24px;margin-bottom:17px}
+    .service h3{font-size:18px;margin:0 0 8px}.service p{color:var(--muted);font-size:14px;margin:0}
+    .feature{background:#252b30}.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+    .feature-art{border-radius:18px;min-height:330px;background:radial-gradient(circle at 50% 35%,rgba(255,139,43,.2),transparent 45%),linear-gradient(140deg,#384148,#171c20);border:1px solid #4a545b;display:grid;place-items:center;text-align:center;padding:30px}
+    .sun{font-size:78px;color:var(--orange)}.feature-art strong{display:block;font-size:21px}.feature-art span{color:var(--muted);font-size:13px}
+    .feature h2{font-size:clamp(28px,3vw,40px);line-height:1.15;margin:10px 0 16px}.feature p{color:var(--muted)}
+    .ticks{list-style:none;padding:0;margin:22px 0}.ticks li{margin:10px 0;color:#e5e9eb}.ticks li:before{content:"✓";color:var(--orange);font-weight:900;margin-right:10px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{padding:23px;background:var(--panel);border-radius:14px;border:1px solid var(--line)}.num{color:var(--orange);font-size:13px;font-weight:900;letter-spacing:1px}.step h3{margin:8px 0}.step p{margin:0;color:var(--muted);font-size:14px}
+    .cta{background:linear-gradient(115deg,#ff8b2b,#ffad62);color:#202529;padding:48px;border-radius:20px;display:flex;justify-content:space-between;align-items:center;gap:24px}.cta h2{font-size:clamp(26px,3vw,38px);line-height:1.15;margin:0 0 8px}.cta p{margin:0;color:#3b3027}.cta .btn{background:#202529;color:white;border-color:#202529;white-space:nowrap}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.contact-card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:27px}.contact-card h3{margin-top:0}.contact-row{display:flex;gap:13px;align-items:center;margin:18px 0}.contact-row .ico{color:var(--orange);font-size:22px}.contact-row small{display:block;color:var(--muted)}
+    footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .float{position:fixed;right:20px;bottom:20px;z-index:20;background:#20bd62;color:white;border-radius:50px;padding:13px 18px;font-weight:800;box-shadow:0 8px 30px #0006}
+    @media(max-width:800px){nav{display:none}.hero{padding:54px 0}.hero-grid,.feature-grid,.contact-grid{grid-template-columns:1fr}.hero-visual{min-height:290px}.services{grid-template-columns:repeat(2,1fr)}.trust-grid{grid-template-columns:1fr}.trust-item{justify-content:flex-start}.cta{padding:30px;align-items:flex-start;flex-direction:column}.steps{grid-template-columns:1fr}}
+    @media(max-width:520px){.services{grid-template-columns:1fr}h1{letter-spacing:-1.3px}.lead{font-size:16px}.hero-visual{min-height:250px}.visual-icon{font-size:90px}.float{right:12px;bottom:12px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#anasayfa"><span class="bolt">ϟ</span><span>YAPICI ELEKTRİK<small>ELEKTRİK • ENERJİ • TEKNOLOJİ</small></span></a>
+    <nav><a href="#hizmetler">Hizmetler</a><a href="#enerji">Enerji Çözümleri</a><a href="#surec">Nasıl Çalışıyoruz?</a><a href="#iletisim">İletişim</a></nav>
+    <a class="btn" href="https://wa.me/905386675449?text=Merhaba%2C%20Yap%C4%B1c%C4%B1%20Elektrik%27ten%20hizmet%20almak%20istiyorum." target="_blank" rel="noopener">Teklif Al ↗</a>
+  </div>
+</header>
 
+<main>
+  <section class="hero" id="anasayfa">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Sakarya genelinde elektrik ve enerji çözümleri</div>
+        <h1>Güvenli enerji.<br><span>Güçlü çözümler.</span></h1>
+        <p class="lead">Elektrik tesisatından araç şarj istasyonlarına, güneş enerjisi sistemlerinden bakım ve arızaya kadar ihtiyaçlarınıza profesyonel çözümler.</p>
+        <div class="actions">
+          <a class="btn" href="https://wa.me/905386675449?text=Merhaba%2C%20hizmetleriniz%20hakk%C4%B1nda%20bilgi%20ve%20teklif%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan Teklif Al</a>
+          <a class="btn outline" href="tel:+905386675449">☎ Hemen Ara</a>
+        </div>
+      </div>
+      <div class="hero-visual"><div class="circuit"></div><div class="visual-icon">ϟ</div><div class="visual-caption"><strong>Yapıcı Elektrik</strong><span>Elektrik ve yeni nesil enerji uygulamaları</span></div></div>
+    </div>
+  </section>
+
+  <div class="trust"><div class="wrap trust-grid">
+    <div class="trust-item"><b>✓</b> Sakarya geneli hizmet</div>
+    <div class="trust-item"><b>✓</b> Doğrudan usta iletişimi</div>
+    <div class="trust-item"><b>✓</b> İhtiyaca uygun çözümler</div>
+  </div></div>
+
+  <section id="hizmetler">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Hizmetlerimiz</div><h2>İhtiyacınız olan enerji çözümleri</h2><p>Konut ve iş yerleri için elektrik uygulamaları ve yeni nesil enerji sistemlerinde keşif, planlama ve kurulum desteği.</p></div>
+      <div class="services">
+        <article class="service"><div class="ico">⌂</div><h3>Komple Elektrik Tesisatı</h3><p>Yeni yapı ve dairelerde elektrik tesisatı, kablolama ve uygulama işleri.</p></article>
+        <article class="service"><div class="ico">ϟ</div><h3>Arıza, Bakım ve Onarım</h3><p>Elektrik arızalarının tespiti, bakım ve onarım hizmetleri.</p></article>
+        <article class="service"><div class="ico">▦</div><h3>Elektrik Panosu</h3><p>Pano montajı, düzenleme, bağlantı ve kablolama uygulamaları.</p></article>
+        <article class="service"><div class="ico">⌁</div><h3>Araç Şarj İstasyonları</h3><p>Elektrikli araç şarj ünitesi kurulumu ve uygun elektrik altyapısının hazırlanması.</p></article>
+        <article class="service"><div class="ico">☼</div><h3>Güneş Paneli Sistemleri</h3><p>Güneş enerjisi sistemleri için panel ve elektrik bağlantı uygulamaları.</p></article>
+        <article class="service"><div class="ico">✧</div><h3>Aydınlatma Sistemleri</h3><p>İç ve dış mekân aydınlatma, LED çözümleri ve montaj uygulamaları.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="feature" id="enerji">
+    <div class="wrap feature-grid">
+      <div class="feature-art"><div><div class="sun">☼</div><strong>Yeni Nesil Enerji</strong><span>Güneş enerjisi • Elektrikli araç şarj çözümleri</span></div></div>
+      <div><div class="eyebrow">Enerjinin geleceğine hazır olun</div><h2>Güneş enerjisi ve elektrikli araç şarj çözümleri</h2><p>Enerji ihtiyaçlarınıza uygun sistemin belirlenmesi ve kurulum sürecinin planlanması için bizimle iletişime geçin.</p>
+        <ul class="ticks"><li>Elektrikli araç şarj ünitesi kurulumu</li><li>Şarj istasyonu için elektrik altyapısı</li><li>Güneş paneli ve sistem bağlantıları</li><li>İhtiyaca göre çözüm ve teklif</li></ul>
+        <a class="btn" href="https://wa.me/905386675449?text=Merhaba%2C%20g%C3%BCne%C5%9F%20paneli%20veya%20ara%C3%A7%20%C5%9Farj%20istasyonu%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Enerji Çözümleri İçin İletişime Geç</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="surec">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Kolay ve şeffaf süreç</div><h2>Nasıl çalışıyoruz?</h2><p>İhtiyacınızı dinliyor, uygun uygulamayı planlıyor ve süreci sizinle birlikte netleştiriyoruz.</p></div>
+      <div class="steps">
+        <div class="step"><div class="num">01 / İLETİŞİM</div><h3>İhtiyacınızı anlatın</h3><p>Telefon veya WhatsApp üzerinden yapılacak işi ve konumunuzu paylaşın.</p></div>
+        <div class="step"><div class="num">02 / DEĞERLENDİRME</div><h3>Çözümü planlayalım</h3><p>İşin kapsamını değerlendirelim; gerekli durumlarda keşif ve teklif sürecini belirleyelim.</p></div>
+        <div class="step"><div class="num">03 / UYGULAMA</div><h3>İşinizi tamamlayalım</h3><p>Üzerinde anlaşılan uygulamayı planlanan şekilde gerçekleştirelim.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap"><div class="cta"><div><h2>Elektrik işleriniz için<br>hemen teklif alın.</h2><p>Yapıcı Elektrik, Sakarya genelinde hizmetinizde.</p></div><a class="btn" href="https://wa.me/905386675449?text=Merhaba%2C%20Yap%C4%B1c%C4%B1%20Elektrik%27ten%20teklif%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan Ulaşın ↗</a></div></div>
+  </section>
+
+  <section id="iletisim">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">İletişim</div><h2>Projenizi konuşalım</h2><p>Hizmetlerimiz hakkında bilgi almak veya teklif istemek için bize ulaşın.</p></div>
+      <div class="contact-grid">
+        <div class="contact-card"><h3>Yapıcı Elektrik</h3>
+          <div class="contact-row"><span class="ico">☎</span><div><small>Telefon</small><a href="tel:+905386675449"><strong>0538 667 54 49</strong></a></div></div>
+          <div class="contact-row"><span class="ico">◉</span><div><small>WhatsApp</small><a href="https://wa.me/905386675449" target="_blank" rel="noopener"><strong>WhatsApp üzerinden yazın</strong></a></div></div>
+          <div class="contact-row"><span class="ico">⌖</span><div><small>Hizmet bölgesi</small><strong>Sakarya geneli</strong></div></div>
+        </div>
+        <div class="contact-card"><h3>Hızlı teklif isteyin</h3><p style="color:var(--muted)">Yapılacak işi kısaca yazın. WhatsApp mesajınız hazır şekilde açılsın.</p>
+          <a class="btn" style="width:100%;margin-top:12px" href="https://wa.me/905386675449?text=Merhaba%2C%20Yap%C4%B1lacak%20i%C5%9F%3A%20%0AKonum%3A%20%0A" target="_blank" rel="noopener">Teklif Mesajı Oluştur</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap foot"><div>© <span id="year"></span> Yapıcı Elektrik. Tüm hakları saklıdır.</div><div>Sakarya • Elektrik • Enerji Çözümleri</div></div></footer>
+<a class="float" href="https://wa.me/905386675449?text=Merhaba%2C%20Yap%C4%B1c%C4%B1%20Elektrik%27ten%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp ↗</a>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
