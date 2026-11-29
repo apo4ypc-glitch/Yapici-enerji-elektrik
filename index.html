@@ -1,6 +1,59 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
+  <script>
+function startAnalytics() {
+  if (window.analyticsStarted) return;
+  window.analyticsStarted = true;
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function(){dataLayer.push(arguments);};
+  gtag('js', new Date());
+  gtag('config', 'G-E077YDK2GH');
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=G-E077YDK2GH';
+  document.head.appendChild(s);
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+  var panel = document.createElement('div');
+  panel.style.cssText = 'position:fixed;bottom:85px;left:15px;right:15px;max-width:460px;background:#292f34;color:white;padding:20px;border:1px solid #ff8b2b;border-radius:12px;z-index:99999;box-shadow:0 4px 20px #0005';
+  panel.innerHTML = `
+    <strong>Çerez Tercihleri</strong>
+    <p style="font-size:14px;margin:10px 0">
+    Site kullanımını analiz etmek için izninizle Google Analytics kullanıyoruz.
+    </p>
+    <button id="acceptAnalytics" style="background:#ff8b2b;color:#222;border:0;padding:12px;border-radius:6px;cursor:pointer">Kabul Et</button>
+    <button id="rejectAnalytics" style="background:#444;color:white;border:0;padding:12px;border-radius:6px;cursor:pointer">Reddet</button>
+  `;
+  document.body.appendChild(panel);
+
+  var preference = document.createElement('button');
+  preference.textContent = 'Çerez Tercihleri';
+  preference.style.cssText = 'background:transparent;color:inherit;border:0;padding:12px;cursor:pointer';
+  (document.querySelector('footer') || document.body).appendChild(preference);
+
+  preference.onclick = function() {
+    panel.hidden = false;
+  };
+
+  document.getElementById('acceptAnalytics').onclick = function() {
+    localStorage.setItem('analyticsConsent', 'yes');
+    panel.hidden = true;
+    startAnalytics();
+  };
+
+  document.getElementById('rejectAnalytics').onclick = function() {
+    localStorage.setItem('analyticsConsent', 'no');
+    window['ga-disable-G-E077YDK2GH'] = true;
+    location.reload();
+  };
+
+  var consent = localStorage.getItem('analyticsConsent');
+  panel.hidden = consent === 'yes' || consent === 'no';
+  if (consent === 'yes') startAnalytics();
+});
+  </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Yapıcı Enerji Elektrik, Sakarya ve Marmara bölgesinde elektrik tesisatı, arıza, LED aydınlatma, güneş paneli ve araç şarj istasyonu kurulumu hizmetleri sunar.">
