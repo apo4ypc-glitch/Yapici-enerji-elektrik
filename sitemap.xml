@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.yapicienerjielektrik.com/</loc>
+    <loc>https://yapicienerjielektrik.com/</loc>
+  </url>
+  <url>
+    <loc>https://yapicienerjielektrik.com/elektrik-tesisati.html</loc>
+  </url>
+  <url>
+    <loc>https://yapicienerjielektrik.com/elektrik-ariza-bakim.html</loc>
+  </url>
+  <url>
+    <loc>https://yapicienerjielektrik.com/elektrik-panosu.html</loc>
+  </url>
+  <url>
+    <loc>https://yapicienerjielektrik.com/arac-sarj-istasyonu.html</loc>
+  </url>
+  <url>
+    <loc>https://yapicienerjielektrik.com/gunes-paneli.html</loc>
+  </url>
+  <url>
+    <loc>https://yapicienerjielektrik.com/led-aydinlatma.html</loc>
   </url>
 </urlset>
